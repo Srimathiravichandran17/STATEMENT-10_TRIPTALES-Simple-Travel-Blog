@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripTales — Write a Travel Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-lockup">
+          <a href="index.html" class="brand-name">TripTales</a>
+          <svg class="doodle doodle-burst" viewBox="0 0 36 32" fill="none" aria-hidden="true">
+            <path d="M9 17C7.8 13.5 7.2 10.2 7.5 6.8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M16.5 19.5C19.5 16.5 22.8 14 26.8 12.2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M19.5 25.5C22.6 25.2 25.6 25.3 28.5 26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <p class="brand-tagline">Quiet notes from places near and far</p>
+      </div>
+      <nav aria-label="Primary navigation" class="site-nav">
+        <a href="index.html" class="nav-active" aria-current="page">Write a Story</a>
+        <a href="stories.html">Saved Stories</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="write-story" class="composer-section" aria-labelledby="composer-heading">
+      <svg class="doodle doodle-sparkle" viewBox="0 0 64 72" fill="none" aria-hidden="true">
+        <path d="M16 64C23 50 30 39 38 29" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M39 19V9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M46 21L52 13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M49 28L58 26" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M46 35L53 41" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M32 21L26 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M29 28L20 27" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+
+      <div class="section-header">
+        <h1 id="composer-heading">Share a Travel Story</h1>
+        <p class="section-subtitle">
+          Capture a favorite moment, quiet street, or unforgettable view.
+        </p>
+      </div>
+
+      <form id="story-form" class="story-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="story-title">
+              Story Title <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="story-title"
+              name="title"
+              placeholder="e.g., Early Morning in Kyoto"
+              maxlength="120"
+              required
+            />
+            <p id="title-error" class="error-message" role="alert" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="story-location">Destination <span class="optional-mark">(optional)</span></label>
+            <input
+              type="text"
+              id="story-location"
+              name="location"
+              placeholder="e.g., Kyoto, Japan"
+              maxlength="80"
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="story-body">
+            Your Story <span class="required-mark" aria-hidden="true">*</span>
+          </label>
+          <textarea
+            id="story-body"
+            name="story"
+            rows="6"
+            placeholder="Write about what you saw, tasted, or felt along the way..."
+            required
+          ></textarea>
+          <p id="story-error" class="error-message" role="alert" aria-live="polite"></p>
+        </div>
+
+        <div class="form-actions">
+          <div class="feedback-wrap">
+            <svg class="doodle doodle-swoosh" viewBox="0 0 48 26" fill="none" aria-hidden="true">
+              <path d="M5 17C16 9 29 7 42 10" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+              <path d="M12 22C21 16 30 15 39 17" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+            </svg>
+            <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn-primary">Post Story</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>TripTales</strong> &mdash; A minimal travel journal.</p>
+      <svg class="doodle doodle-footer-puff" viewBox="0 0 46 32" fill="none" aria-hidden="true">
+        <path d="M14 20C10.5 20.5 8 18 8.5 14.8C9 12 11.8 10.8 14 11.5C15 8.5 18.2 7 21.2 8.2C23.8 9.2 25 11.8 24.4 14.4C27 14.5 28.8 16.8 28 19.3C27.2 21.6 24.8 22.5 22.6 21.8" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M29 22L36 27" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 18L40 21" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

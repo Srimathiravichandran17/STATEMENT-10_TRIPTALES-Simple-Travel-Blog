@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripTales — Read Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-lockup">
+          <a href="index.html" class="brand-name">TripTales</a>
+          <svg class="doodle doodle-burst" viewBox="0 0 36 32" fill="none" aria-hidden="true">
+            <path d="M9 17C7.8 13.5 7.2 10.2 7.5 6.8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M16.5 19.5C19.5 16.5 22.8 14 26.8 12.2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M19.5 25.5C22.6 25.2 25.6 25.3 28.5 26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <p class="brand-tagline">Quiet notes from places near and far</p>
+      </div>
+      <nav aria-label="Primary navigation" class="site-nav">
+        <a href="index.html">Write a Story</a>
+        <a href="stories.html" class="nav-active">Saved Stories</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div class="story-topbar">
+      <a href="stories.html" class="back-link">&larr; Back to Saved Stories</a>
+      <svg class="doodle doodle-triangles" viewBox="0 0 42 32" fill="none" aria-hidden="true">
+        <path d="M9 6L15 17L6 16Z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M23 7L32 10L25 18Z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M20 22L28 24L22 29Z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <section id="full-story" class="full-story-section" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>TripTales</strong> &mdash; A minimal travel journal.</p>
+      <svg class="doodle doodle-footer-puff" viewBox="0 0 46 32" fill="none" aria-hidden="true">
+        <path d="M14 20C10.5 20.5 8 18 8.5 14.8C9 12 11.8 10.8 14 11.5C15 8.5 18.2 7 21.2 8.2C23.8 9.2 25 11.8 24.4 14.4C27 14.5 28.8 16.8 28 19.3C27.2 21.6 24.8 22.5 22.6 21.8" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M29 22L36 27" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M32 18L40 21" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
